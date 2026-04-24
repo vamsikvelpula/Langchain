@@ -5,7 +5,6 @@ load_dotenv()
 
 llm = ChatOpenAI(model="gpt-4")
 
-result = llm.invoke("What is the current time in India?")
+result = llm.invoke("What was the capital of India?")
 
-print(result)
-
+print(result.content)
